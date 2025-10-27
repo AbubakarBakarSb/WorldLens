@@ -1,0 +1,27 @@
+.search-bar {
+	display: flex;
+	align-items: center;
+	height: 44px;
+	width: min(280px, 100%);
+
+	background-color: var(--elements_color);
+	box-shadow: var(--shadow);
+	color: var(--text_color);
+
+	border-radius: 8px;
+	overflow: hidden;
+	user-select: none;
+}
+
+.search-icon {
+	margin-inline: 12px;
+	font-size: 1.5rem;
+}
+
+.search-input {
+	outline: none;
+	border: none;
+	background-color: var(--elements_color);
+	width: 100%;
+	color: inherit;
+}

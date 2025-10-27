@@ -1,0 +1,31 @@
+.error-container {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	align-items: center;
+	color: var(--text_color);
+	border-top: 1px solid var(--text_color);
+	padding-top: 64px;
+}
+
+.error-h1 {
+	font-size: 1.6rem;
+	line-height: 1.2;
+	text-align: center;
+	/* use explicit color (with fallback) and increase specificity */
+	color: var(--text_color, #111) !important;
+	display: block;
+}
+
+.error-button {
+	background-color: var(--elements_color);
+	box-shadow: var(--shadow);
+	color: inherit;
+	border: none;
+	outline: none;
+	padding: 8px 16px;
+	border-radius: 8px;
+	cursor: pointer;
+	text-decoration: none;
+	display: inline-block;
+}

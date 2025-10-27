@@ -1,0 +1,13 @@
+.search-filter-container {
+	display: flex;
+	margin-block: 32px 64px;
+	margin-inline: 8px;
+	justify-content: space-between;
+}
+
+@media (width<= 700px) {
+	.search-filter-container {
+		flex-direction: column;
+		gap: 8px;
+	}
+}

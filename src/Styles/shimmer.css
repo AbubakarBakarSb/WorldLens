@@ -1,0 +1,21 @@
+.shimmer {
+	border-top-left-radius: 8px;
+	border-top-right-radius: 8px;
+	background: linear-gradient(
+		to bottom,
+		var(--background_color),
+		var(--elements_color)
+	);
+	background-size: 100% 200%;
+	animation: shimmer 1.5s infinite;
+}
+
+/* Shimmer Effect Animation */
+@keyframes shimmer {
+	0% {
+	}
+	100% {
+		background-position: 0% 100%;
+		background-position: 0% -100%;
+	}
+}
