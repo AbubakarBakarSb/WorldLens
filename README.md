@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WorldLens — my notes
 
 Hi — this is WorldLens, a small learning project where I built a country explorer app with React and Vite. I wrote this README in plain language so you (and future me) can quickly understand how to run the app and what I changed.
@@ -82,3 +83,7 @@ If you want me to do anything next, say one of these (I will implement it):
 - "overwrite README" — I'll replace this file or create a nicer one in my own words.
 
 Thanks — tell me which of the next steps you'd like and I'll start working on it.
+=======
+# WorldLens
+Hi — this is WorldLens, a small learning project where I built a country explorer app with React and Vite. 
+>>>>>>> 4e41c0d7da7a6d598803505e1a58fe3a978bc6a2
